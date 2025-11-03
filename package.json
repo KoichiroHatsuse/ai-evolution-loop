@@ -1,0 +1,19 @@
+{
+  "name": "ai-evolution-loop",
+  "version": "1.0.0",
+  "description": "Claude Code スラッシュコマンドによるコーディングルール自動学習システム",
+  "type": "module",
+  "keywords": [
+    "claude-code",
+    "automation",
+    "learning",
+    "ai",
+    "self-evolution"
+  ],
+  "author": "Koichiro Hatsuse <khatsuse@iyell.jp>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khatsuse/ai-evolution-loop.git"
+  }
+}

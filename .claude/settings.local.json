@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(if [ -d \"specs\" ])",
+      "Bash(then ls -d specs/*-ai-evolution-loop)",
+      "Bash(fi)",
+      "Bash(pwsh:*)",
+      "Bash(git checkout:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "SlashCommand(/speckit.clarify)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(git rev-parse:*)",
+      "Bash(if [ -d \"src\" ])",
+      "Bash(then echo \"exists\")",
+      "Bash(else echo \"not exists\")",
+      "Bash(if [ -d \"node_modules\" ])",
+      "Bash(then echo \"installed\")",
+      "Bash(else echo \"not installed\")",
+      "Bash(npm install)",
+      "Bash(npx tsc:*)",
+      "Bash(tree:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
